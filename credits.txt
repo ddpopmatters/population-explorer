@@ -1,0 +1,14 @@
+Population Explorer | Population Matters
+https://explore.populationmatters.org/
+
+Population Matters supplied the 2026 identity, original educational activities, historical series, maps, illustrations and photographs. The nine pictograms distinguish shares of total biomass. The selection of species is illustrative. The original data references for the activities are in Data sources.
+
+United Nations, Department of Economic and Social Affairs, Population Division. World Population Prospects 2024. https://population.un.org/wpp/ . CC BY 3.0 IGO https://creativecommons.org/licenses/by/3.0/igo/
+Adapted for the interactive timeline. Historical estimates cover 1950–2023 and medium projections cover 2024–2100. Totals on the chart refer to 1 July. The moving world count interpolates between January and July figures, using PM’s published mid-year series. Earlier figures are from the original Population Explorer. Projections are conditional. The climate activity uses 2021 population for the comparison with 2021 emissions.
+
+Globe surface by Reto Stöckli, NASA Earth Observatory, Blue Marble Next Generation, August 2004.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography/
+Cloud texture from the Three.js project, examples/textures/planets/earth_clouds_1024.png. https://github.com/mrdoob/three.js
+The combined globe illustrates geography at every date. It does not show predicted changes in land cover. Country boundaries are for illustration. Some small territories are shown as points.
+
+D3, TopoJSON Client, Tailwind CSS, Three.js, Inter and Secular One licence notices are provided in the licences directory. Brand and photographic assets remain the property of their respective rights holders.
